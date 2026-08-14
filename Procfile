@@ -1,1 +1,1 @@
-web: gunicorn neutrikenya.wsgi:application
+web: gunicorn neutrikenya.neutrikenya.wsgi:application
